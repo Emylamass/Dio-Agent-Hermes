@@ -17,9 +17,6 @@ Em cenários reais de segurança e desenvolvimento, responder sem entender o amb
 ---
 
 ## Estrutura do Projeto e Arquivos Criados/Alterados
-
-> Ajuste a árvore abaixo conforme os arquivos finais do seu repositório.
-
 ```text
 dio-agent/
 ├── AGENTS.md                           # Tabela de skills e regras de ativação do agente
